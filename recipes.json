@@ -1,0 +1,438 @@
+[
+  {
+    "id": "beef-congee",
+    "name": "Beef & veggie rice porridge",
+    "minAge": 6,
+    "cuisine": "Asian",
+    "iron": "Iron-rich",
+    "ironSource": "Beef",
+    "ingredients": [
+      "Rice",
+      "ground beef",
+      "zucchini",
+      "carrot",
+      "onion",
+      "water"
+    ],
+    "method": "Simmer rice until very soft. Cook beef to 160°F with onion, add soft vegetables and rice, simmer and mash.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "squash-beef",
+    "name": "Butternut beef meatball mash",
+    "minAge": 6,
+    "cuisine": "Western",
+    "iron": "Iron-rich",
+    "ironSource": "Beef",
+    "ingredients": [
+      "Ground beef",
+      "cooked butternut squash",
+      "garlic powder",
+      "ginger"
+    ],
+    "method": "Mix beef and squash, form patties and bake to 160°F. Break apart and mash with squash.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "lentil-carrot",
+    "name": "Red lentil & carrot mash",
+    "minAge": 6,
+    "cuisine": "Mixed",
+    "iron": "Iron-rich",
+    "ironSource": "Lentils",
+    "ingredients": [
+      "Red lentils",
+      "carrot",
+      "cumin",
+      "water",
+      "olive oil"
+    ],
+    "method": "Simmer rinsed lentils and carrots until very soft, about 25 minutes. Add oil and mash.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "fortified-oats",
+    "name": "Iron-fortified baby oatmeal",
+    "minAge": 6,
+    "cuisine": "Western",
+    "iron": "Iron-rich",
+    "ironSource": "Fortified cereal",
+    "ingredients": [
+      "Iron-fortified infant oat cereal",
+      "breast milk or prepared formula",
+      "soft pear"
+    ],
+    "method": "Prepare cereal per package and stir in mashed pear. Serve immediately.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "chicken-pumpkin",
+    "name": "Chicken & pumpkin puree",
+    "minAge": 6,
+    "cuisine": "Mixed",
+    "iron": "Iron-rich",
+    "ironSource": "Chicken",
+    "ingredients": [
+      "Chicken thigh",
+      "pumpkin",
+      "water",
+      "olive oil"
+    ],
+    "method": "Cook chicken to 165°F and steam pumpkin until tender. Check bones and blend.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "tofu-spinach",
+    "name": "Silken tofu & spinach bowl",
+    "minAge": 6,
+    "cuisine": "Asian",
+    "iron": "Contains iron",
+    "ironSource": "Soy",
+    "ingredients": [
+      "Silken tofu",
+      "spinach",
+      "olive oil",
+      "sweet potato"
+    ],
+    "method": "Cook spinach thoroughly and blend with warmed tofu and soft sweet potato.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "egg-avocado",
+    "name": "Soft egg & avocado mash",
+    "minAge": 6,
+    "cuisine": "Mixed",
+    "iron": "Contains iron",
+    "ironSource": "Egg",
+    "ingredients": [
+      "Egg",
+      "avocado",
+      "water"
+    ],
+    "method": "Scramble egg until fully cooked and mash with avocado.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "salmon-potato",
+    "name": "Salmon & potato mash",
+    "minAge": 6,
+    "cuisine": "Western",
+    "iron": "Contains iron",
+    "ironSource": "Fish",
+    "ingredients": [
+      "Boneless salmon",
+      "potato",
+      "lemon",
+      "water"
+    ],
+    "method": "Cook fish to 145°F, remove every bone, mash with tender potato.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "whitebean-tomato",
+    "name": "White bean & tomato puree",
+    "minAge": 6,
+    "cuisine": "Mixed",
+    "iron": "Iron-rich",
+    "ironSource": "Beans",
+    "ingredients": [
+      "Unsalted cooked white beans",
+      "cooked tomato",
+      "olive oil"
+    ],
+    "method": "Mash cooked beans completely with peeled cooked tomato and oil.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "quinoa-pear",
+    "name": "Quinoa & pear breakfast bowl",
+    "minAge": 6,
+    "cuisine": "Western",
+    "iron": "Contains iron",
+    "ironSource": "Quinoa",
+    "ingredients": [
+      "Quinoa",
+      "water",
+      "pear",
+      "cinnamon"
+    ],
+    "method": "Cook quinoa until very soft and blend with stewed pear.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "turkey-rice",
+    "name": "Turkey & rice patties",
+    "minAge": 7,
+    "cuisine": "Asian",
+    "iron": "Iron-rich",
+    "ironSource": "Turkey",
+    "ingredients": [
+      "Ground turkey",
+      "soft cooked rice",
+      "grated zucchini"
+    ],
+    "method": "Mix ingredients, shape patties, cook to 165°F and mash moist.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "chickpea-soup",
+    "name": "Creamy chickpea cauliflower soup",
+    "minAge": 7,
+    "cuisine": "Western",
+    "iron": "Iron-rich",
+    "ironSource": "Chickpeas",
+    "ingredients": [
+      "Unsalted cooked chickpeas",
+      "cauliflower",
+      "onion",
+      "water"
+    ],
+    "method": "Simmer vegetables until tender, add chickpeas and puree completely.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "beef-pasta",
+    "name": "Soft beef & tomato pasta",
+    "minAge": 8,
+    "cuisine": "Western",
+    "iron": "Iron-rich",
+    "ironSource": "Beef",
+    "ingredients": [
+      "Pasta",
+      "ground beef",
+      "tomato",
+      "carrot"
+    ],
+    "method": "Cook pasta extra soft. Cook beef to 160°F and simmer with tomato and carrot. Mash together.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "spinach-omelette",
+    "name": "Tender spinach egg strips",
+    "minAge": 8,
+    "cuisine": "Mixed",
+    "iron": "Contains iron",
+    "ironSource": "Egg",
+    "ingredients": [
+      "Eggs",
+      "cooked spinach",
+      "olive oil"
+    ],
+    "method": "Whisk eggs with finely chopped cooked spinach, cook fully and slice or mash.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "lentil-bolognese",
+    "name": "Lentil & veggie pasta sauce",
+    "minAge": 8,
+    "cuisine": "Western",
+    "iron": "Iron-rich",
+    "ironSource": "Lentils",
+    "ingredients": [
+      "Red lentils",
+      "tomato",
+      "zucchini",
+      "pasta"
+    ],
+    "method": "Simmer lentils and vegetables until soft, blend and mix with extra-soft pasta.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "salmon-cakes",
+    "name": "Tender salmon-potato cakes",
+    "minAge": 9,
+    "cuisine": "Western",
+    "iron": "Contains iron",
+    "ironSource": "Fish",
+    "ingredients": [
+      "Cooked boneless salmon",
+      "mashed potato",
+      "egg"
+    ],
+    "method": "Remove all bones, mix with potato and egg, cook until egg fully set.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "broccoli-tofu",
+    "name": "Broccoli tofu rice bowl",
+    "minAge": 9,
+    "cuisine": "Asian",
+    "iron": "Contains iron",
+    "ironSource": "Soy",
+    "ingredients": [
+      "Tofu",
+      "broccoli",
+      "soft rice",
+      "water"
+    ],
+    "method": "Steam broccoli until very soft, crumble tofu and mix with moist rice.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "chicken-lentil",
+    "name": "Mild chicken lentil curry",
+    "minAge": 10,
+    "cuisine": "Asian",
+    "iron": "Iron-rich",
+    "ironSource": "Lentils and chicken",
+    "ingredients": [
+      "Chicken thigh",
+      "red lentils",
+      "carrot",
+      "coconut milk",
+      "turmeric"
+    ],
+    "method": "Simmer until chicken reaches 165°F and lentils are soft. Mash.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "sweetpotato-beans",
+    "name": "Sweet potato black bean mash",
+    "minAge": 10,
+    "cuisine": "Mixed",
+    "iron": "Iron-rich",
+    "ironSource": "Beans",
+    "ingredients": [
+      "Sweet potato",
+      "unsalted cooked black beans",
+      "tomato"
+    ],
+    "method": "Steam sweet potato, completely mash beans with cooked tomato and combine.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "pumpkin-quinoa",
+    "name": "Savory pumpkin quinoa bowl",
+    "minAge": 10,
+    "cuisine": "Western",
+    "iron": "Contains iron",
+    "ironSource": "Quinoa",
+    "ingredients": [
+      "Cooked quinoa",
+      "pumpkin puree"
+    ],
+    "method": "Cook quinoa until tender and fold into pumpkin puree.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "soft-fish-rice",
+    "name": "Ginger fish rice bowl",
+    "minAge": 12,
+    "cuisine": "Asian",
+    "iron": "Contains iron",
+    "ironSource": "Fish",
+    "ingredients": [
+      "Deboned white fish",
+      "rice",
+      "bok choy",
+      "ginger"
+    ],
+    "method": "Poach fish to 145°F and remove bones. Combine with soft rice and finely chopped cooked greens.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "bean-patties",
+    "name": "Soft bean & vegetable patties",
+    "minAge": 12,
+    "cuisine": "Mixed",
+    "iron": "Iron-rich",
+    "ironSource": "Beans",
+    "ingredients": [
+      "Mashed beans",
+      "cooked carrot",
+      "oat flour",
+      "egg"
+    ],
+    "method": "Mix, shape soft patties and cook egg fully.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "beef-noodle",
+    "name": "Beef & soft noodle soup",
+    "minAge": 15,
+    "cuisine": "Asian",
+    "iron": "Iron-rich",
+    "ironSource": "Beef",
+    "ingredients": [
+      "Cooked shredded beef",
+      "noodles",
+      "carrots",
+      "unsalted stock"
+    ],
+    "method": "Simmer beef and carrot until tender, add noodles and cook soft. Cut noodles short.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "egg-veg-muffins",
+    "name": "Soft veggie egg cups",
+    "minAge": 18,
+    "cuisine": "Western",
+    "iron": "Contains iron",
+    "ironSource": "Egg",
+    "ingredients": [
+      "Eggs",
+      "cooked spinach",
+      "zucchini"
+    ],
+    "method": "Whisk eggs with vegetables and bake until centers fully set.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "family-stew",
+    "name": "Mild lentil family stew",
+    "minAge": 21,
+    "cuisine": "Mixed",
+    "iron": "Iron-rich",
+    "ironSource": "Lentils",
+    "ingredients": [
+      "Lentils",
+      "sweet potato",
+      "tomato",
+      "vegetables"
+    ],
+    "method": "Simmer until very soft and remove child portion before salting.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  },
+  {
+    "id": "chicken-broccoli",
+    "name": "Chicken broccoli couscous",
+    "minAge": 24,
+    "cuisine": "Western",
+    "iron": "Contains iron",
+    "ironSource": "Chicken",
+    "ingredients": [
+      "Cooked chicken",
+      "couscous",
+      "broccoli",
+      "olive oil"
+    ],
+    "method": "Cook couscous and broccoli until soft, shred chicken and combine with oil and water.",
+    "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
+    "source": ""
+  }
+]
