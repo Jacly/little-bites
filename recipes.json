@@ -16,7 +16,33 @@
     ],
     "method": "Simmer rice until very soft. Cook beef to 160°F with onion, add soft vegetables and rice, simmer and mash.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Beef"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "ground beef"
+        ]
+      },
+      {
+        "name": "Choline",
+        "sources": [
+          "ground beef"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "ground beef"
+        ]
+      }
+    ]
   },
   {
     "id": "squash-beef",
@@ -33,7 +59,33 @@
     ],
     "method": "Mix beef and squash, form patties and bake to 160°F. Break apart and mash with squash.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Beef"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Ground beef"
+        ]
+      },
+      {
+        "name": "Choline",
+        "sources": [
+          "Ground beef"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Ground beef"
+        ]
+      }
+    ]
   },
   {
     "id": "lentil-carrot",
@@ -51,7 +103,27 @@
     ],
     "method": "Simmer rinsed lentils and carrots until very soft, about 25 minutes. Add oil and mash.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Lentils"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Red lentils"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "olive oil"
+        ]
+      }
+    ]
   },
   {
     "id": "fortified-oats",
@@ -67,7 +139,21 @@
     ],
     "method": "Prepare cereal per package and stir in mashed pear. Serve immediately.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Fortified cereal"
+        ]
+      },
+      {
+        "name": "Calcium",
+        "sources": [
+          "Iron-fortified infant oat cereal"
+        ]
+      }
+    ]
   },
   {
     "id": "chicken-pumpkin",
@@ -84,7 +170,33 @@
     ],
     "method": "Cook chicken to 165°F and steam pumpkin until tender. Check bones and blend.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Chicken"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Chicken thigh"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Chicken thigh"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "olive oil"
+        ]
+      }
+    ]
   },
   {
     "id": "tofu-spinach",
@@ -101,7 +213,15 @@
     ],
     "method": "Cook spinach thoroughly and blend with warmed tofu and soft sweet potato.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "olive oil"
+        ]
+      }
+    ]
   },
   {
     "id": "egg-avocado",
@@ -117,7 +237,27 @@
     ],
     "method": "Scramble egg until fully cooked and mash with avocado.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Choline",
+        "sources": [
+          "Egg"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Egg"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "avocado"
+        ]
+      }
+    ]
   },
   {
     "id": "salmon-potato",
@@ -134,7 +274,33 @@
     ],
     "method": "Cook fish to 145°F, remove every bone, mash with tender potato.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "DHA / Omega-3",
+        "sources": [
+          "Boneless salmon"
+        ]
+      },
+      {
+        "name": "Vitamin D",
+        "sources": [
+          "Boneless salmon"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Boneless salmon"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "Boneless salmon"
+        ]
+      }
+    ]
   },
   {
     "id": "whitebean-tomato",
@@ -150,7 +316,33 @@
     ],
     "method": "Mash cooked beans completely with peeled cooked tomato and oil.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Beans"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Unsalted cooked white beans"
+        ]
+      },
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "cooked tomato"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "olive oil"
+        ]
+      }
+    ]
   },
   {
     "id": "quinoa-pear",
@@ -167,7 +359,8 @@
     ],
     "method": "Cook quinoa until very soft and blend with stewed pear.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": []
   },
   {
     "id": "turkey-rice",
@@ -183,7 +376,27 @@
     ],
     "method": "Mix ingredients, shape patties, cook to 165°F and mash moist.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Turkey"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Ground turkey"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Ground turkey"
+        ]
+      }
+    ]
   },
   {
     "id": "chickpea-soup",
@@ -200,7 +413,27 @@
     ],
     "method": "Simmer vegetables until tender, add chickpeas and puree completely.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Chickpeas"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Unsalted cooked chickpeas"
+        ]
+      },
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "cauliflower"
+        ]
+      }
+    ]
   },
   {
     "id": "beef-pasta",
@@ -217,7 +450,39 @@
     ],
     "method": "Cook pasta extra soft. Cook beef to 160°F and simmer with tomato and carrot. Mash together.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Beef"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "ground beef"
+        ]
+      },
+      {
+        "name": "Choline",
+        "sources": [
+          "ground beef"
+        ]
+      },
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "tomato"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "ground beef"
+        ]
+      }
+    ]
   },
   {
     "id": "spinach-omelette",
@@ -233,7 +498,27 @@
     ],
     "method": "Whisk eggs with finely chopped cooked spinach, cook fully and slice or mash.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Choline",
+        "sources": [
+          "Eggs"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Eggs"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "olive oil"
+        ]
+      }
+    ]
   },
   {
     "id": "lentil-bolognese",
@@ -250,7 +535,27 @@
     ],
     "method": "Simmer lentils and vegetables until soft, blend and mix with extra-soft pasta.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Lentils"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Red lentils"
+        ]
+      },
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "tomato"
+        ]
+      }
+    ]
   },
   {
     "id": "salmon-cakes",
@@ -266,7 +571,40 @@
     ],
     "method": "Remove all bones, mix with potato and egg, cook until egg fully set.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "DHA / Omega-3",
+        "sources": [
+          "Cooked boneless salmon"
+        ]
+      },
+      {
+        "name": "Choline",
+        "sources": [
+          "egg"
+        ]
+      },
+      {
+        "name": "Vitamin D",
+        "sources": [
+          "Cooked boneless salmon"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Cooked boneless salmon",
+          "egg"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "Cooked boneless salmon"
+        ]
+      }
+    ]
   },
   {
     "id": "broccoli-tofu",
@@ -283,7 +621,15 @@
     ],
     "method": "Steam broccoli until very soft, crumble tofu and mix with moist rice.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "broccoli"
+        ]
+      }
+    ]
   },
   {
     "id": "chicken-lentil",
@@ -301,7 +647,28 @@
     ],
     "method": "Simmer until chicken reaches 165°F and lentils are soft. Mash.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Lentils and chicken"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Chicken thigh",
+          "red lentils"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Chicken thigh"
+        ]
+      }
+    ]
   },
   {
     "id": "sweetpotato-beans",
@@ -317,7 +684,27 @@
     ],
     "method": "Steam sweet potato, completely mash beans with cooked tomato and combine.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Beans"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "unsalted cooked black beans"
+        ]
+      },
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "tomato"
+        ]
+      }
+    ]
   },
   {
     "id": "pumpkin-quinoa",
@@ -332,7 +719,8 @@
     ],
     "method": "Cook quinoa until tender and fold into pumpkin puree.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": []
   },
   {
     "id": "soft-fish-rice",
@@ -349,7 +737,21 @@
     ],
     "method": "Poach fish to 145°F and remove bones. Combine with soft rice and finely chopped cooked greens.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "bok choy"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Deboned white fish"
+        ]
+      }
+    ]
   },
   {
     "id": "bean-patties",
@@ -366,7 +768,33 @@
     ],
     "method": "Mix, shape soft patties and cook egg fully.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Beans"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Mashed beans"
+        ]
+      },
+      {
+        "name": "Choline",
+        "sources": [
+          "egg"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "egg"
+        ]
+      }
+    ]
   },
   {
     "id": "beef-noodle",
@@ -383,7 +811,33 @@
     ],
     "method": "Simmer beef and carrot until tender, add noodles and cook soft. Cut noodles short.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Beef"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Cooked shredded beef"
+        ]
+      },
+      {
+        "name": "Choline",
+        "sources": [
+          "Cooked shredded beef"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Cooked shredded beef"
+        ]
+      }
+    ]
   },
   {
     "id": "egg-veg-muffins",
@@ -399,7 +853,21 @@
     ],
     "method": "Whisk eggs with vegetables and bake until centers fully set.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Choline",
+        "sources": [
+          "Eggs"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Eggs"
+        ]
+      }
+    ]
   },
   {
     "id": "family-stew",
@@ -416,7 +884,27 @@
     ],
     "method": "Simmer until very soft and remove child portion before salting.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Iron-rich",
+        "sources": [
+          "Lentils"
+        ]
+      },
+      {
+        "name": "Zinc",
+        "sources": [
+          "Lentils"
+        ]
+      },
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "tomato"
+        ]
+      }
+    ]
   },
   {
     "id": "chicken-broccoli",
@@ -433,6 +921,32 @@
     ],
     "method": "Cook couscous and broccoli until soft, shred chicken and combine with oil and water.",
     "safety": "Serve soft and moist, with age-appropriate texture and shape. Supervise upright eating. Check allergens (including egg, soy, fish, wheat) before serving.",
-    "source": ""
+    "source": "",
+    "nutrients": [
+      {
+        "name": "Zinc",
+        "sources": [
+          "Cooked chicken"
+        ]
+      },
+      {
+        "name": "Vitamin C",
+        "sources": [
+          "broccoli"
+        ]
+      },
+      {
+        "name": "Vitamin B12",
+        "sources": [
+          "Cooked chicken"
+        ]
+      },
+      {
+        "name": "Healthy fats",
+        "sources": [
+          "olive oil"
+        ]
+      }
+    ]
   }
 ]
